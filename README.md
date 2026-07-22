@@ -151,8 +151,12 @@ This project covers the following Physical Design stages:
 ---
 
 ## Author
-
-**[Student Name]**
+The author team consists of 5 members, including:
+**Lý Hoàng Khang**
+**Lý Vĩnh Khang**
+**Nguyễn Nhật Hào**
+**Nguyễn Phan Thái Sơn**
+**NGuyễn Hữu Bình**
 
 Electronics and Telecommunications Engineering Student
 
